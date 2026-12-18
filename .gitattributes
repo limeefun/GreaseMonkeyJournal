@@ -61,3 +61,7 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+# Software factory scripts run under bash/python: keep LF
+factory/checks.sh text eol=lf
+factory/bin/* text eol=lf

@@ -466,3 +466,11 @@ UpgradeLog*.htm
 *.tmp_testlog.yml
 *.tmp_testtrace.yml
 *.tmp_testcoverage.yml
+
+# Software factory runtime state
+/factory/jobs/
+/.worktrees/
+
+# factory scripts live in factory/bin (not a .NET build output)
+!/factory/bin/
+/factory/bin/__pycache__/
